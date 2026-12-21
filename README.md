@@ -48,8 +48,8 @@ The project connects to a **MySQL database**, and the scripts for database creat
    ```
 
 2. Open the project in Delphi.
-3. Configure your MySQL connection in the `MySQLConnection.ini` file.
-4. Run the SQL scripts from `/SQL` folder to create and populate the database.
+3. Copy `MySQLConnection.example.ini` to `MySQLConnection.ini` (next to the executable) and set your MySQL credentials.
+4. Run the SQL scripts from the `/SQLFiles` folder to create and populate the database.
 5. Build & Run the application.
 
 ---

@@ -39,7 +39,7 @@
 #Linux64/
 
 # Delphi compiler-generated binaries (safe to delete)
-#*.exe
+*.exe
 #*.dll
 #*.bpl
 *.bpi
@@ -80,3 +80,6 @@ __recovery/
 
 # Boss dependency manager vendor folder https://github.com/HashLoad/boss
 modules/
+
+# Local database credentials (copy MySQLConnection.example.ini)
+MySQLConnection.ini
